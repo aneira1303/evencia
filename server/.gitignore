@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Secrets: never commit these
+.env
+.env.*
+!.env.example
+
+# Local databases (the app uses SQLite when DATABASE_URL is empty)
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+
+# Build output
+dist/
+build/
+.vite/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Uploads (remove this line if you want to commit sample uploads)
+uploads/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Vercel / Render local folders
+.vercel/
+.render/
